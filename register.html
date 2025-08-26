@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DLS25 — Jamoa ro'yxati</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="container narrow">
+    <h1>Jamoa bilan ro'yxatdan o'tish</h1>
+    <p class="note">
+      Eslatma: Har bir ishtirokchi bo‘yicha barcha maydonlarni to‘ldiring.
+      Umumiy reyting 100 dan oshmasin, onlayn tier 1–7 oralig‘ida bo‘lsin.
+      Har bir ishtirokchi uchun 2 ta skrinshot kerak.
+    </p>
+
+    <form id="teamForm" novalidate>
+      <fieldset>
+        <legend>Jamoa</legend>
+        <div class="grid">
+          <label>
+            <span>Jamoa nomi</span>
+            <input type="text" name="teamName" required placeholder="Masalan: Tashkent United"/>
+          </label>
+          <label>
+            <span>Kapitan telefon raqami</span>
+            <input type="tel" name="captainPhone" required placeholder="+998 XX XXX XX XX" />
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Ishtirokchi bloklari -->
+      <div id="players">
+        <!-- Ishtirokchi 1 -->
+        <fieldset class="player">
+          <legend>Ishtirokchi 1</legend>
+          <div class="grid">
+            <label>
+              <span>Ism, familiya</span>
+              <input type="text" name="p1_fullname" required placeholder="To'liq ism"/>
+            </label>
+            <label>
+              <span>Telefon raqami</span>
+              <input type="tel" name="p1_phone" required placeholder="+998 XX XXX XX XX"/>
+            </label>
+          </div>
+          <div class="grid">
+            <label>
+              <span>DLS25 shaxsiy jamoasi</span>
+              <input type="text" name="p1_club" required placeholder="Masalan: Real Dream"/>
+            </label>
+            <label>
+              <span>Umumiy reyting</span>
+              <input type="number" name="p1_overall" required min="1" max="100" placeholder="1–100"/>
+            </label>
+          </div>
+          <div class="grid">
+            <label>
+              <span>Onlayn tier</span>
+              <select name="p1_tier" required>
+                <option value="" disabled selected>Tanlang (1–7)</option>
+                <option>1</option><option>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6</option><option>7</option>
+              </select>
+            </label>
+            <div></div>
+          </div>
+          <div class="grid">
+            <label>
+              <span>Skrinshot 1</span>
+              <input type="file" name="p1_ss1" required accept="image/*"/>
+            </label>
+            <label>
+              <span>Skrinshot 2</span>
+              <input type="file" name="p1_ss2" required accept="image/*"/>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Ishtirokchi 2 -->
+        <fieldset class="player">
+          <legend>Ishtirokchi 2</legend>
+          <div class="grid">
+            <label>
+              <span>Ism, familiya</span>
+              <input type="text" name="p2_fullname" required/>
+            </label>
+            <label>
+              <span>Telefon raqami</span>
+              <input type="tel" name="p2_phone" required/>
+            </label>
+          </div>
+          <div class="grid">
+            <label>
+              <span>DLS25 shaxsiy jamoasi</span>
+              <input type="text" name="p2_club" required/>
+            </label>
+            <label>
+              <span>Umumiy reyting</span>
+              <input type="number" name="p2_overall" required min="1" max="100"/>
+            </label>
+          </div>
+          <div class="grid">
+            <label>
+              <span>Onlayn tier</span>
+              <select name="p2_tier" required>
+                <option value="" disabled selected>Tanlang (1–7)</option>
+                <option>1</option><option>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6</option><option>7</option>
+              </select>
+            </label>
+            <div></div>
+          </div>
+          <div class="grid">
+            <label>
+              <span>Skrinshot 1</span>
+              <input type="file" name="p2_ss1" required accept="image/*"/>
+            </label>
+            <label>
+              <span>Skrinshot 2</span>
+              <input type="file" name="p2_ss2" required accept="image/*"/>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Ishtirokchi 3 -->
+        <fieldset class="player">
+          <legend>Ishtirokchi 3</legend>
+          <div class="grid">
+            <label>
+              <span>Ism, familiya</span>
+              <input type="text" name="p3_fullname" required/>
+            </label>
+            <label>
+              <span>Telefon raqami</span>
+              <input type="tel" name="p3_phone" required/>
+            </label>
+          </div>
+          <div class="grid">
+            <label>
+              <span>DLS25 shaxsiy jamoasi</span>
+              <input type="text" name="p3_club" required/>
+            </label>
+            <label>
+              <span>Umumiy reyting</span>
+              <input type="number" name="p3_overall" required min="1" max="100"/>
+            </label>
+          </div>
+          <div class="grid">
+            <label>
+              <span>Onlayn tier</span>
+              <select name="p3_tier" required>
+                <option value="" disabled selected>Tanlang (1–7)</option>
+                <option>1</option><option>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6</option><option>7</option>
+              </select>
+            </label>
+            <div></div>
+          </div>
+          <div class="grid">
+            <label>
+              <span>Skrinshot 1</span>
+              <input type="file" name="p3_ss1" required accept="image/*"/>
+            </label>
+            <label>
+              <span>Skrinshot 2</span>
+              <input type="file" name="p3_ss2" required accept="image/*"/>
+            </label>
+          </div>
+        </fieldset>
+
+        <!-- Ishtirokchi 4 -->
+        <fieldset class="player">
+          <legend>Ishtirokchi 4</legend>
+          <div class="grid">
+            <label>
+              <span>Ism, familiya</span>
+              <input type="text" name="p4_fullname" required/>
+            </label>
+            <label>
+              <span>Telefon raqami</span>
+              <input type="tel" name="p4_phone" required/>
+            </label>
+          </div>
+          <div class="grid">
+            <label>
+              <span>DLS25 shaxsiy jamoasi</span>
+              <input type="text" name="p4_club" required/>
+            </label>
+            <label>
+              <span>Umumiy reyting</span>
+              <input type="number" name="p4_overall" required min="1" max="100"/>
+            </label>
+          </div>
+          <div class="grid">
+            <label>
+              <span>Onlayn tier</span>
+              <select name="p4_tier" required>
+                <option value="" disabled selected>Tanlang (1–7)</option>
+                <option>1</option><option>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6</option><option>7</option>
+              </select>
+            </label>
+            <div></div>
+          </div>
+          <div class="grid">
+            <label>
+              <span>Skrinshot 1</span>
+              <input type="file" name="p4_ss1" required accept="image/*"/>
+            </label>
+            <label>
+              <span>Skrinshot 2</span>
+              <input type="file" name="p4_ss2" required accept="image/*"/>
+            </label>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" type="submit">Yuborish</button>
+        <button class="btn ghost" type="reset">Tozalash</button>
+      </div>
+
+      <p id="formMsg" class="msg"></p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 DLS25 Turniri</p>
+  </footer>
+
+  <script src="register.js"></script>
+</body>
+</html>
